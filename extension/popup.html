@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>LinkScrub — Copy Clean Links</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" width="32" height="32">
+    <div>
+      <h1>LinkScrub</h1>
+      <p>Copy clean links, without the tracking.</p>
+    </div>
+  </header>
+
+  <main>
+    <label for="original-url">Current page link</label>
+    <textarea id="original-url" rows="3" readonly spellcheck="false"></textarea>
+
+    <label for="cleaned-url">Clean link</label>
+    <textarea id="cleaned-url" rows="3" readonly spellcheck="false"></textarea>
+
+    <div id="removed-wrap">
+      <span id="removed-label">Removed tracking parameters</span>
+      <div id="removed-list" aria-labelledby="removed-label"></div>
+    </div>
+
+    <button id="copy-button" type="button">Copy Clean Link</button>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer>
+    <a href="https://aqtechtools.com/" target="_blank" rel="noopener">More free tools by AQ Tech Tools</a>
+    <span aria-hidden="true">·</span>
+    <a href="https://aqtechtools.com/blog/hide-sensitive-information-screen-sharing" target="_blank" rel="noopener">Screen-sharing privacy guide</a>
+  </footer>
+
+  <script src="clean.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
