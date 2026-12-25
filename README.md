@@ -6,12 +6,14 @@ newsletter and it usually carries tags like `utm_source`, `fbclid`, or
 `gclid`. LinkScrub strips those and puts the clean link on your
 clipboard.
 
+**[➕ Add to Chrome — Free](https://chromewebstore.google.com/detail/linkscrub-%E2%80%94-copy-clean-li/hnpidbghgdoplaibdijkdbcbpkdomfbh)** ·
 **[🌐 LinkScrub page](https://aqtechtools.com/linkscrub)** ·
 **[More free tools by AQ Tech Tools](https://aqtechtools.com/)**
 
-> **Chrome Web Store status:** submitted and **pending review**. The
-> install link will be added here after Google approves the listing.
-> Until then, you can install from source using the steps below.
+> **Live on the Chrome Web Store.** Install LinkScrub free from the
+> official listing above — no account, no subscription. Installing
+> from source (developer mode) is also possible; see the steps near
+> the bottom of this README.
 
 
 ## How it works
